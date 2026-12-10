@@ -13,9 +13,9 @@ If other people start using this, I'll try and streamline this process as much a
 ## Generated Content
 🌐 [Activities Dashboard](https://strava-data-analysis.streamlit.app/)
 
-📅 Stats last updated on: **2026-12-10 03:52:40**
+📅 Stats last updated on: **2026-12-10 19:09:45**
 
-🏃‍♂️ Most recent run: 0 years, 1 months, 7 days, 22 hours and 1 minutes
+🏃‍♂️ Most recent run: 0 years, 1 months, 8 days, 13 hours and 18 minutes
 
 ![1 Summary Card Weekly](assets/1_summary_card_weekly.png?raw=true "1 Summary Card Weekly")
 
